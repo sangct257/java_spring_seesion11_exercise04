@@ -1,0 +1,8 @@
+2026-07-20 23:46:42.842 [restartedMain] INFO  ra.demo.DemoApplication - Starting DemoApplication using Java 17.0.6 with PID 5616 (C:\Users\TuPC\Desktop\Java Spring\Bai Tap\seesion11ex04\demo\build\classes\java\main started by ADMIN in C:\Users\TuPC\Desktop\Java Spring\Bai Tap\seesion11ex04)
+2026-07-20 23:46:42.842 [restartedMain] INFO  ra.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-20 23:46:43.159 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-07-20 23:46:43.209 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@5594bcc2
+2026-07-20 23:46:43.215 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-07-20 23:46:43.419 [restartedMain] INFO  ra.demo.DemoApplication - Started DemoApplication in 0.716 seconds (process running for 99.182)
+2026-07-20 23:47:20.555 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-07-20 23:47:20.556 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
